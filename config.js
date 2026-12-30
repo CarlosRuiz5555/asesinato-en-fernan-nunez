@@ -1,0 +1,1 @@
+window.AFN_CONFIG={"url": "https://ettrsjkqbqceniwqftie.supabase.co", "key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImV0dHJzamtxYnFjZW5pd3FmdGllIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg2MDc1MzcsImV4cCI6MjExNDE4MzUzN30.BSm7smI_wgFgVP1GDd6QX6x5RZarAppKhvs0mqsLK5E", "publishable": "sb_publishable_1b2wRAOw0bXS8Yzmic2WAg_7MpCAFlS"};
